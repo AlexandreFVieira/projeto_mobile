@@ -11,10 +11,10 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Imepac">
+
         <activity
-            android:name=".FormLogin"
+            android:name="Tela_Perfil"
             android:exported="true"
-            android:label="Imepac"
             android:theme="@style/AppTheme">
 
             <intent-filter>
@@ -25,8 +25,20 @@
         </activity>
 
         <activity
+            android:name=".FormCadastro"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+
+        <activity
+            android:name=".FormLogin"
+            android:exported="false"
+            android:label="Imepac"
+            android:theme="@style/AppTheme"/>
+
+        <activity
             android:name=".MainActivity"
             android:exported="false" />
+
     </application>
 
 </manifest>

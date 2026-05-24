@@ -34,6 +34,8 @@
         app:layout_constraintStart_toStartOf="@+id/containercomponens"
         app:layout_constraintEnd_toEndOf="@+id/containercomponens"
         app:layout_constraintTop_toTopOf="@id/containercomponens"
+        android:maxLength="25"
+        android:inputType="textEmailAddress"
         />
     <EditText
         android:id="@+id/edit_senha"
@@ -43,5 +45,36 @@
         app:layout_constraintStart_toStartOf="@+id/containercomponens"
         app:layout_constraintEnd_toEndOf="@+id/containercomponens"
         app:layout_constraintTop_toBottomOf="@+id/edit_email"
+        android:maxLength="25"
+        android:inputType="textPassword"
         />
+    <!--Button-->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/bt_entrada"
+        android:text="@string/entrar"
+        style="@style/button"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edit_senha" /> <ProgressBar
+    android:id="@+id/progressbar"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="20dp"
+    android:visibility="invisible"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toBottomOf="@+id/containercomponens" />
+    <TextView
+    android:id="@+id/text_tela_cadastro"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="@string/text_cadastro"
+    android:textSize="18dp"
+    android:textColor="@color/white"
+    android:textStyle="bold"
+    android:layout_marginTop="20dp"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintTop_toBottomOf="@+id/progressbar" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>

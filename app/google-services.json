@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "563320841696",
+    "project_id": "projeto-imepac-2103e",
+    "storage_bucket": "projeto-imepac-2103e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563320841696:android:37f0da07af41ed5b23b785",
+        "android_client_info": {
+          "package_name": "br.com.faculdade.imepac"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAj1MFPjeEnJWqPZgKXQkEh5DvANT5IQoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

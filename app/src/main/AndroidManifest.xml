@@ -15,9 +15,10 @@
         android:theme="@style/Theme.Imepac">
         <activity
             android:name=".TelaPrincipal"
-            android:exported="false" />
+            android:exported="false"
+            android:theme="@style/AppTheme"/>
         <activity
-            android:name=".Tela_Perfil"
+            android:name=".TelaPerfil"
             android:exported="false"
             android:theme="@style/AppTheme" />
         <activity

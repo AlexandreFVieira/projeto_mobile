@@ -61,7 +61,7 @@ class FormLogin : AppCompatActivity() {
                 if (task.isSuccessful) {
                     // Autenticação bem-sucedida: esconde barra de progresso e vai para TelaPrincipal[cite: 5]
                     progressbar.visibility = View.GONE
-                    val intent = Intent(this@FormLogin, TelaPerfil::class.java)
+                    val intent = Intent(this@FormLogin, TelaPrincipal::class.java)
                     startActivity(intent)
                     finish() // Finaliza a tela de login para o usuário não voltar a ela clicando em "Voltar"[cite: 5]
                 } else {

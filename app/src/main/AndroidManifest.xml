@@ -13,18 +13,26 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Imepac">
+
+        <!-- Tela principal (hub de navegação) -->
         <activity
             android:name=".TelaPrincipal"
             android:exported="false"
-            android:theme="@style/AppTheme"/>
+            android:theme="@style/AppTheme" />
+
+        <!-- Perfil do usuário -->
         <activity
             android:name=".TelaPerfil"
             android:exported="false"
             android:theme="@style/AppTheme" />
+
+        <!-- Cadastro de usuário -->
         <activity
             android:name=".FormCadastro"
             android:exported="false"
             android:theme="@style/AppTheme" />
+
+        <!-- Login (launcher) -->
         <activity
             android:name=".FormLogin"
             android:exported="true"
@@ -32,10 +40,34 @@
             android:theme="@style/AppTheme">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Cadastro de veículo (Insert 2) -->
+        <activity
+            android:name=".FormVeiculo"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+
+        <!-- Lista de frota (Multi Read + Paginação) -->
+        <activity
+            android:name=".ListaFrota"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+
+        <!-- Detalhe do veículo (Single Read) -->
+        <activity
+            android:name=".DetalheVeiculo"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+
+        <!-- Atualizar veículo (Update + Regra GLPI) -->
+        <activity
+            android:name=".AtualizarVeiculo"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+
         <activity
             android:name=".MainActivity"
             android:exported="false" />

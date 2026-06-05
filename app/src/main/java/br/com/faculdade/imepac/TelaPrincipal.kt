@@ -1,20 +1,40 @@
 package br.com.faculdade.imepac
 
+import android.content.Intent
 import android.os.Bundle
-import androidx.activity.enableEdgeToEdge
+import android.widget.LinearLayout
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
 
 class TelaPrincipal : AppCompatActivity() {
+
+    private lateinit var cardListaFrota: LinearLayout
+    private lateinit var cardFormVeiculo: LinearLayout
+    private lateinit var cardMeuPerfil: LinearLayout
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
         setContentView(R.layout.activity_tela_principal)
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
-            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
-            insets
+
+        supportActionBar?.hide()
+
+        IniciarComponentes()
+
+        cardListaFrota.setOnClickListener {
+            startActivity(Intent(this, ListaFrota::class.java))
         }
+
+        cardFormVeiculo.setOnClickListener {
+            startActivity(Intent(this, FormVeiculo::class.java))
+        }
+
+        cardMeuPerfil.setOnClickListener {
+            startActivity(Intent(this, TelaPerfil::class.java))
+        }
+    }
+
+    private fun IniciarComponentes() {
+        cardListaFrota = findViewById(R.id.card_lista_frota)
+        cardFormVeiculo = findViewById(R.id.card_form_veiculo)
+        cardMeuPerfil = findViewById(R.id.card_meu_perfil)
     }
 }

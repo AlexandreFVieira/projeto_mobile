@@ -86,7 +86,32 @@
             android:textSize="12sp"
             android:textColor="@color/white"
             android:paddingLeft="12dp" android:paddingRight="12dp"
-            android:background="@drawable/badge_em_uso"/>
+            android:background="@drawable/badge_em_uso"
+            android:layout_marginRight="8dp"/>
+
+        <!-- Botão Inativar -->
+        <Button
+            android:id="@+id/btn_inativar"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:text="🚫 Inativar"
+            android:textSize="12sp"
+            android:textColor="@color/white"
+            android:paddingLeft="12dp" android:paddingRight="12dp"
+            android:backgroundTint="#E65100"
+            android:layout_marginRight="8dp"/>
+
+        <!-- Botão Excluir -->
+        <Button
+            android:id="@+id/btn_excluir"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:text="🗑 Excluir"
+            android:textSize="12sp"
+            android:textColor="@color/white"
+            android:paddingLeft="12dp" android:paddingRight="12dp"
+            android:backgroundTint="#B71C1C"/>
+
     </LinearLayout>
 
 </LinearLayout>

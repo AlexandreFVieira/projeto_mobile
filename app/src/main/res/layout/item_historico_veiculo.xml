@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/card_nav"
+    android:elevation="2dp"
+    android:layout_marginLeft="16dp"
+    android:layout_marginRight="16dp"
+    android:layout_marginBottom="12dp"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Linha superior: identificação + badge de ação -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_hist_identificacao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/agro_text_primary"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:text="PAT-0001" />
+
+            <TextView
+                android:id="@+id/tv_hist_marca_modelo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/agro_text_secondary"
+                android:textSize="13sp"
+                android:text="John Deere 5078E" />
+        </LinearLayout>
+
+        <!-- Badge da ação -->
+        <TextView
+            android:id="@+id/tv_hist_badge_acao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:text="Ativo"
+            android:background="@drawable/badge_disponivel" />
+
+    </LinearLayout>
+
+    <!-- Divisor -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E0E0E0"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Datas -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📅 Cadastrado em"
+                android:textSize="11sp"
+                android:textColor="@color/agro_text_secondary"/>
+
+            <TextView
+                android:id="@+id/tv_hist_data_cadastro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:textColor="@color/agro_text_primary"
+                android:textStyle="bold"
+                android:text="01/06/2025" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/ll_hist_data_acao"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tv_hist_label_data_acao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🗓 Inativado em"
+                android:textSize="11sp"
+                android:textColor="@color/agro_text_secondary"/>
+
+            <TextView
+                android:id="@+id/tv_hist_data_acao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:textColor="@color/agro_text_primary"
+                android:textStyle="bold"
+                android:text="07/06/2025" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Comentário -->
+    <TextView
+        android:id="@+id/tv_hist_comentario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:textSize="13sp"
+        android:textColor="@color/agro_text_secondary"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:background="#F5F5F5"
+        android:text="💬 Comentário aqui"
+        android:visibility="gone"/>
+
+</LinearLayout>

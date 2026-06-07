@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/tv_dialog_titulo_acao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Confirmar ação"
+        android:textSize="16sp"
+        android:textColor="#333333"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tv_dialog_desc_acao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Esta ação ficará registrada no histórico da frota."
+        android:textSize="13sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:text="Comentário (opcional):"
+        android:textSize="13sp"
+        android:textColor="#666666"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"/>
+
+    <EditText
+        android:id="@+id/et_comentario_acao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ex: Veículo com defeito no motor..."
+        android:inputType="textMultiLine|textCapSentences"
+        android:minLines="2"
+        android:maxLines="4"
+        android:gravity="top"
+        android:background="@drawable/edit_text"
+        android:padding="12dp"/>
+
+</LinearLayout>

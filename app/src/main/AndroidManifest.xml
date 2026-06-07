@@ -68,6 +68,12 @@
             android:exported="false"
             android:theme="@style/AppTheme" />
 
+        <!-- Histórico da Frota (relatório de veículos) -->
+        <activity
+            android:name=".HistoricoFrota"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+
         <activity
             android:name=".MainActivity"
             android:exported="false" />

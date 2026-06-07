@@ -56,4 +56,37 @@
         android:textSize="14sp"
         android:text="John Deere 5078E" />
 
+    <!-- Linha de ação: botões CRUD -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp"
+        android:gravity="end">
+
+        <!-- Botão Finalizar — visível apenas quando status != Disponível -->
+        <Button
+            android:id="@+id/btn_finalizar"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:text="✓ Finalizar"
+            android:textSize="12sp"
+            android:textColor="@color/white"
+            android:paddingLeft="12dp" android:paddingRight="12dp"
+            android:background="@drawable/badge_disponivel"
+            android:layout_marginRight="8dp"
+            android:visibility="gone"/>
+
+        <!-- Botão Alterar Status — sempre visível -->
+        <Button
+            android:id="@+id/btn_alterar_status"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:text="Alterar Status"
+            android:textSize="12sp"
+            android:textColor="@color/white"
+            android:paddingLeft="12dp" android:paddingRight="12dp"
+            android:background="@drawable/badge_em_uso"/>
+    </LinearLayout>
+
 </LinearLayout>

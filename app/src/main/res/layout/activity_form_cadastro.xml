@@ -1,74 +1,99 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/background"
+    android:background="@color/agro_background"
     tools:context=".FormCadastro">
+  <LinearLayout android:orientation="vertical"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content">
 
-    <TextView
-        android:id="@+id/title_cadastro"
-        android:layout_width="wrap_content"
+    <!-- Header verde com logo -->
+    <LinearLayout android:background="@color/agro_green_dark"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Cadastre-se"
-        android:textSize="50sp"
-        android:textStyle="bold"
-        android:layout_marginTop="100dp"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        />
+        android:paddingTop="48dp" android:paddingBottom="32dp"
+        android:gravity="center" android:orientation="vertical">
 
-    <View
-        android:id="@+id/containercomponens"
-        style="@style/ContainerComponents"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/title_cadastro"
-        />
+      <ImageView
+          android:layout_width="100dp" android:layout_height="100dp"
+          android:src="@drawable/agrifleet_logo"
+          android:contentDescription="Logo AgriFleet"/>
 
-    <EditText
-        android:id="@+id/edit_nome"
-        style="@style/Edit_Text"
-        android:hint="nome"
-        android:inputType="text"
-        app:layout_constraintTop_toTopOf="@+id/containercomponens"
-        app:layout_constraintStart_toStartOf="@id/containercomponens"
-        app:layout_constraintEnd_toEndOf="@id/containercomponens"
-        />
+      <TextView android:text="Criar Conta"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textColor="@color/white" android:textSize="26sp"
+          android:textStyle="bold" android:layout_marginTop="12dp"/>
 
-    <EditText
-        android:id="@+id/edit_email"
-        style="@style/Edit_Text"
-        android:hint="email"
-        android:inputType="textEmailAddress"
-        android:drawableRight="@drawable/email"
-        app:layout_constraintTop_toBottomOf="@+id/edit_nome"
-        app:layout_constraintStart_toStartOf="@id/containercomponens"
-        app:layout_constraintEnd_toEndOf="@id/containercomponens"
-        />
+      <TextView android:text="Preencha seus dados de acesso"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textColor="#B2DFDB" android:textSize="14sp"
+          android:layout_marginTop="4dp"/>
+    </LinearLayout>
 
-    <EditText
-        android:id="@+id/edit_senha"
-        style="@style/Edit_Text"
-        android:hint="senha"
-        android:inputType="textPassword"
-        android:drawableRight="@drawable/senha"
-        app:layout_constraintTop_toBottomOf="@+id/edit_email"
-        app:layout_constraintStart_toStartOf="@id/containercomponens"
-        app:layout_constraintEnd_toEndOf="@id/containercomponens"
-        />
+    <!-- Campos -->
+    <LinearLayout android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="20dp" android:paddingRight="20dp" android:paddingTop="24dp">
 
-    <androidx.appcompat.widget.AppCompatButton
-        android:id="@+id/bt_cadastrar"
-        android:text="Cadastrar"
-        android:layout_marginTop="30dp"
-        style="@style/button"
-        app:layout_constraintTop_toBottomOf="@id/containercomponens"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        />
+      <TextView android:text="Nome completo"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textColor="@color/agro_text_secondary" android:textSize="13sp"
+          android:textStyle="bold" android:layout_marginBottom="6dp"/>
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+      <EditText android:id="@+id/edit_nome"
+          style="@style/Edit_Text"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginLeft="0dp" android:layout_marginRight="0dp"
+          android:hint="Seu nome" android:inputType="textCapWords"/>
+
+      <TextView android:text="E-mail"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textColor="@color/agro_text_secondary" android:textSize="13sp"
+          android:textStyle="bold" android:layout_marginBottom="6dp" android:layout_marginTop="16dp"/>
+
+      <EditText android:id="@+id/edit_email"
+          style="@style/Edit_Text"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginLeft="0dp" android:layout_marginRight="0dp"
+          android:hint="seu@email.com"
+          android:inputType="textEmailAddress"
+          android:drawableRight="@drawable/email"/>
+
+      <TextView android:text="Senha"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textColor="@color/agro_text_secondary" android:textSize="13sp"
+          android:textStyle="bold" android:layout_marginBottom="6dp" android:layout_marginTop="16dp"/>
+
+      <EditText android:id="@+id/edit_senha"
+          style="@style/Edit_Text"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginLeft="0dp" android:layout_marginRight="0dp"
+          android:hint="Mínimo 6 caracteres"
+          android:inputType="textPassword"
+          android:drawableRight="@drawable/senha"/>
+
+      <Button android:id="@+id/bt_cadastrar"
+          style="@style/button"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:background="@color/agro_green"
+          android:layout_marginLeft="0dp" android:layout_marginRight="0dp"
+          android:layout_marginTop="24dp" android:layout_marginBottom="32dp"
+          android:text="Cadastrar"
+          android:textColor="@color/white"
+          android:textSize="16sp" android:textStyle="bold"/>
+    </LinearLayout>
+  </LinearLayout>
+</ScrollView>

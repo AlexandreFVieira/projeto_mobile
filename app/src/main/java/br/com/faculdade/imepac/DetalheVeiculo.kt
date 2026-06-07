@@ -68,7 +68,9 @@ class DetalheVeiculo : AppCompatActivity() {
                     val identificacao = document.getString("identificacao") ?: "-"
                     val marcaModelo = document.getString("marca_modelo") ?: "-"
                     val tipo = document.getString("tipo") ?: "-"
-                    val horimetro = document.getString("horimetro_inicial") ?: "-"
+                    val medicao     = document.getString("medicao_inicial")
+                                      ?: document.getString("horimetro_inicial") ?: "-"
+                    val tipoMedicao = document.getString("tipo_medicao") ?: "Horímetro"
                     val status = document.getString("status") ?: "Disponível"
                     val usuarioAtual = document.getString("usuario_atual")
                         .let { if (it.isNullOrEmpty()) "Nenhum" else it }
@@ -76,7 +78,7 @@ class DetalheVeiculo : AppCompatActivity() {
                     tvDetIdentificacao.text = identificacao
                     tvDetMarcaModelo.text = marcaModelo
                     tvDetTipo.text = tipo
-                    tvDetHorimetro.text = "$horimetro h"
+                    tvDetHorimetro.text = "$medicao $tipoMedicao"
                     tvDetStatus.text = status
                     tvDetUsuarioAtual.text = usuarioAtual
 

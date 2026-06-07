@@ -53,56 +53,17 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="6dp"
-                android:text="Marca / Modelo"
+                android:text="Categoria do Equipamento"
                 android:textColor="@color/agro_text_secondary"
                 android:textSize="13sp"
                 android:textStyle="bold" />
 
-            <EditText
-                android:id="@+id/edit_marca_modelo"
-                style="@style/Edit_Text"
-                android:layout_marginLeft="0dp"
-                android:layout_marginRight="0dp"
-                android:hint="Ex: John Deere 5078E"
-                android:inputType="textCapWords"
-                android:textSize="15sp" />
-
-            <TextView
-                android:layout_width="wrap_content"
+            <Spinner
+                android:id="@+id/spinner_categoria"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginBottom="6dp"
-                android:layout_marginTop="16dp"
-                android:text="Identificação (Placa / Patrimônio)"
-                android:textColor="@color/agro_text_secondary"
-                android:textSize="13sp"
-                android:textStyle="bold" />
-
-            <EditText
-                android:id="@+id/edit_identificacao"
-                style="@style/Edit_Text"
-                android:layout_marginLeft="0dp"
-                android:layout_marginRight="0dp"
-                android:hint="Ex: ABC-1234 ou PAT-0021"
-                android:inputType="textCapCharacters"
-                android:textSize="15sp" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginBottom="6dp"
-                android:layout_marginTop="16dp"
-                android:text="Horímetro Inicial (h)"
-                android:textColor="@color/agro_text_secondary"
-                android:textSize="13sp"
-                android:textStyle="bold" />
-
-            <EditText
-                android:id="@+id/edit_horimetro_inicial"
-                style="@style/Edit_Text"
-                android:layout_marginLeft="0dp"
-                android:layout_marginRight="0dp"
-                android:hint="Ex: 1520"
-                android:inputType="numberDecimal"
+                android:background="@drawable/edit_text"
+                android:padding="16dp"
                 android:textSize="15sp" />
 
             <TextView
@@ -123,6 +84,70 @@
                 android:padding="16dp"
                 android:textSize="15sp" />
 
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:layout_marginTop="16dp"
+                android:text="Marca / Modelo"
+                android:textColor="@color/agro_text_secondary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/edit_marca_modelo"
+                style="@style/Edit_Text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp"
+                android:hint="Ex: John Deere 5078E"
+                android:inputType="textCapWords"
+                android:textSize="15sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:layout_marginTop="16dp"
+                android:text="Identificação (Placa / Patrimônio)"
+                android:textColor="@color/agro_text_secondary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/edit_identificacao"
+                style="@style/Edit_Text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp"
+                android:hint="Ex: ABC-1234 ou PAT-0021"
+                android:inputType="textCapCharacters"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/tv_label_medicao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:layout_marginTop="16dp"
+                android:text="Horímetro Inicial (h)"
+                android:textColor="@color/agro_text_secondary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/edit_medicao_inicial"
+                style="@style/Edit_Text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp"
+                android:hint="Ex: 1520"
+                android:inputType="numberDecimal"
+                android:textSize="15sp" />
+
             <ProgressBar
                 android:id="@+id/progressbar_veiculo"
                 android:layout_width="wrap_content"
@@ -134,6 +159,8 @@
             <Button
                 android:id="@+id/bt_salvar_veiculo"
                 style="@style/button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
                 android:layout_marginLeft="0dp"
                 android:layout_marginRight="0dp"
                 android:layout_marginTop="24dp"

@@ -39,6 +39,60 @@
             android:textSize="14sp" />
     </LinearLayout>
 
+    <!-- Barra de busca -->
+    <SearchView
+        android:id="@+id/search_view_frota"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:queryHint="Buscar por nome, medição ou operador..."
+        android:iconifiedByDefault="false"
+        android:background="@color/agro_surface"
+        android:padding="8dp"
+        app:layout_constraintTop_toBottomOf="@id/header_lista"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Chips de filtro de status -->
+    <HorizontalScrollView
+        android:id="@+id/scroll_filtros"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:paddingLeft="16dp" android:paddingRight="16dp"
+        android:paddingTop="10dp" android:paddingBottom="10dp"
+        android:background="@color/agro_surface"
+        app:layout_constraintTop_toBottomOf="@id/search_view_frota"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+      <LinearLayout android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:orientation="horizontal">
+
+        <Button android:id="@+id/chip_todos"
+            android:layout_width="wrap_content" android:layout_height="36dp"
+            android:text="Todos" android:textSize="13sp"
+            android:paddingLeft="16dp" android:paddingRight="16dp"
+            android:background="@color/agro_green" android:textColor="@color/white"
+            android:layout_marginRight="8dp"/>
+
+        <Button android:id="@+id/chip_disponivel"
+            android:layout_width="wrap_content" android:layout_height="36dp"
+            android:text="Disponível" android:textSize="13sp"
+            android:paddingLeft="16dp" android:paddingRight="16dp"
+            android:background="@drawable/card_nav"
+            android:textColor="@color/agro_text_primary"
+            android:layout_marginRight="8dp"/>
+
+        <Button android:id="@+id/chip_em_uso"
+            android:layout_width="wrap_content" android:layout_height="36dp"
+            android:text="Em Uso" android:textSize="13sp"
+            android:paddingLeft="16dp" android:paddingRight="16dp"
+            android:background="@drawable/card_nav"
+            android:textColor="@color/agro_text_primary"/>
+      </LinearLayout>
+    </HorizontalScrollView>
+
     <!-- ProgressBar de carregamento -->
     <ProgressBar
         android:id="@+id/progressbar_lista"
@@ -48,7 +102,7 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/header_lista" />
+        app:layout_constraintTop_toBottomOf="@id/scroll_filtros" />
 
     <!-- Mensagem estado vazio -->
     <TextView
@@ -62,7 +116,7 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/header_lista" />
+        app:layout_constraintTop_toBottomOf="@id/scroll_filtros" />
 
     <!-- RecyclerView da lista -->
     <androidx.recyclerview.widget.RecyclerView
@@ -74,6 +128,6 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/header_lista" />
+        app:layout_constraintTop_toBottomOf="@id/scroll_filtros" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

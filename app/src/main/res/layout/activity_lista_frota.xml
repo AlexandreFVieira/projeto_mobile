@@ -89,6 +89,14 @@
             android:text="Em Uso" android:textSize="13sp"
             android:paddingLeft="16dp" android:paddingRight="16dp"
             android:background="@drawable/card_nav"
+            android:textColor="@color/agro_text_primary"
+            android:layout_marginRight="8dp"/>
+
+        <Button android:id="@+id/chip_manutencao"
+            android:layout_width="wrap_content" android:layout_height="36dp"
+            android:text="Em Manutenção" android:textSize="13sp"
+            android:paddingLeft="16dp" android:paddingRight="16dp"
+            android:background="@drawable/card_nav"
             android:textColor="@color/agro_text_primary"/>
       </LinearLayout>
     </HorizontalScrollView>

@@ -18,6 +18,7 @@ class ListaFrota : AppCompatActivity() {
     private lateinit var chipTodos: Button
     private lateinit var chipDisponivel: Button
     private lateinit var chipEmUso: Button
+    private lateinit var chipManutencao: Button
     private lateinit var db: FirebaseFirestore
     private lateinit var adapter: VeiculoAdapter
 
@@ -51,6 +52,7 @@ class ListaFrota : AppCompatActivity() {
         chipTodos       = findViewById(R.id.chip_todos)
         chipDisponivel  = findViewById(R.id.chip_disponivel)
         chipEmUso       = findViewById(R.id.chip_em_uso)
+        chipManutencao  = findViewById(R.id.chip_manutencao)
     }
 
     private fun configurarAdapter() {
@@ -69,7 +71,7 @@ class ListaFrota : AppCompatActivity() {
 
     private fun configurarFiltros() {
         fun atualizarChips(selecionado: Button) {
-            listOf(chipTodos, chipDisponivel, chipEmUso).forEach {
+            listOf(chipTodos, chipDisponivel, chipEmUso, chipManutencao).forEach {
                 it.setBackgroundResource(R.drawable.card_nav)
                 it.setTextColor(getColor(R.color.agro_text_primary))
             }
@@ -90,6 +92,11 @@ class ListaFrota : AppCompatActivity() {
         chipEmUso.setOnClickListener {
             filtroStatusAtual = "Em Uso"
             atualizarChips(chipEmUso)
+            aplicarFiltros(queryBuscaAtual)
+        }
+        chipManutencao.setOnClickListener {
+            filtroStatusAtual = "Em Manutenção"
+            atualizarChips(chipManutencao)
             aplicarFiltros(queryBuscaAtual)
         }
     }
